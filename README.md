@@ -1,16 +1,32 @@
 ## Hi there 👋
 
-<!--
-**dheer25bce10072-svg/dheer25bce10072-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
+Name:   Dheer Jain 
+Branch: Computer Science & Engineering (CORE)
+Year: 1st Year B.Tech
+College: VIT Bhopal University
 
-Here are some ideas to get you started:
+What I Hope to Learn
+I hope to learn how to build real-world applications, understand data structures and algorithms, and explore the exciting world of web development and open-source contributions during my engineering journey!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Currently Learning
+- Python Programming
+- Fundamentals in AI/ML
+- Soft skills
+- Problem solving using different algorithms
+
+
+Goals for This Year
+ Complete 100 coding problems on LeetCode/CodeChef
+ Build my first full-stack web project
+ Contribute to at least 2 open-source projects
+ Learn a new programming language
+ Participate in hackathons
+
+- 😄 Pronouns: ..."The best way to predict the future is to create it."
+- ⚡ Fun fact about me
+I love playing battleground games
+I love musics
+I love football
+
 -->
